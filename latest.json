@@ -1,5 +1,5 @@
 {
-  "version": "0.8.0",
+  "version": "0.10.0",
   "date": "23 Dec 2026",
-  "summary": "An activity log on the Settings page (every change made in HQ, and who made it), a history on each member's card, and a date dropdown on every payments card (today, last week, last month, this year or your own dates)."
+  "summary": "A new People area (everyone from every tool in one list, with linking, filters and tick boxes for Discord roles, messages and email drafts), a new Members page (plans, renewals, failing payments, who left), foldable cards, downloads, comparisons with the period before, and 60 more logos."
 }
