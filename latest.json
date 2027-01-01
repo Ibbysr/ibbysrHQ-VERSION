@@ -1,5 +1,5 @@
 {
-  "version": "0.12.0",
+  "version": "0.12.1",
   "date": "1 Jan 2027",
-  "summary": "Private code: staff logins and the login page now get HQ's page code with the owner-only parts taken out, and owner-only addresses answer like made-up ones. It matters once you have staff logins."
+  "summary": "Fix for the Staff logins add-on: a staff login's menu now shows only the areas you gave it (it could list Applications, Money, Calls or Payment links it couldn't open). Nothing changes for an HQ without staff logins."
 }
