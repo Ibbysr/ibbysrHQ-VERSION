@@ -1,5 +1,5 @@
 {
-  "version": "0.11.0",
+  "version": "0.12.0",
   "date": "1 Jan 2027",
-  "summary": "Edit layout on every page: move, resize, hide and space out your cards like widgets on a phone. Widths snap to a third, half and so on, a card can have its own height with the rest scrolling inside, and each login keeps its own layout on every device."
+  "summary": "Private code: staff logins and the login page now get HQ's page code with the owner-only parts taken out, and owner-only addresses answer like made-up ones. It matters once you have staff logins."
 }
